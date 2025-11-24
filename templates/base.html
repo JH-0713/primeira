@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>blocks</title>
+</head>
+<body>
+
+<a href="{{url_for('home')}}">casa</a>
+<br>
+<a href="{{url_for('func_mercado')}}">mercado</a>
+<br>
+<a href="{{url_for('func_estudantes')}}">estudantes</a>
+
+{% block conteudo %}
+{% endblock conteudo %}
+</body>
+</html>
